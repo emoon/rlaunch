@@ -3,7 +3,7 @@ Author:       Andreas Fredriksson <deplinenoise (at) gmail (dot) com>
 Uploader:     deplinenoise@gmail.com
 Type:         dev/cross
 Architecture: m68k-amigaos
-Version:      1.0
+Version:      1.1
 
 ABOUT
 ===============================================================================
@@ -131,7 +131,10 @@ Arguments:
 
 Options:
   -fsroot        Specifies the file serving directory. The executable
-                 must live in this directory as well. (default: cwd)
+                 must live in this directory as well. (default: the
+                 directory exe_path names, or cwd when it names none.
+                 An Amiga path like c:info names no host directory; a
+                 Windows drive path like c:\dir\prog does)
 
   -port          The TCP port to connect to (default: 7001)
 
